@@ -63,28 +63,10 @@ export default function Home() {
               buildLink: 'https://replit.com/@CoinbaseDev/Onchain-Payments?v=1#README.md'
             },
             {
-              name: 'Instamint',
-              route: '/instamint',
-              description: 'Mint AI-generated images onchain',
-              buildLink: 'https://github.com/coinbase/cdp-sdk-sample-apps/tree/master/app/instamint'
-            },
-            {
               name: 'USDC Payments App',
               route: 'https://www.myusdc.app/',
               description: 'Send testnet USDC to any address in a familiar banking interface',
               buildLink: 'https://github.com/HeimLabs/coinbase-myusdc-backend'
-            },
-            {
-              name: 'USDC Lending App',
-              route: '/usdcflow',
-              description: 'Explore a simple app that uses CDP SDK for decentralized lending and borrowing.',
-              buildLink: 'https://replit.com/@CoinbaseDev/Onchain-Lending#README.md'
-            },
-            {
-              name: 'Onchain AI',
-              route: 'https://aiwalletdemo.com/',
-              description: 'The Onchain AI template provides a simple app for Reinforcement Learning from Human Feedback using the CDP SDK.',
-              buildLink: 'https://replit.com/@CoinbaseDev/Onchain-Machine-Learning?v=1#README.md'
             },
             {
               name: 'Trading Bot',
